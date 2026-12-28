@@ -2,6 +2,10 @@
 title: "Presentations"
 ---
 
+**2027**
+
+- **15th Annual Conference of the Italian Association of Environmental and Resource Economists**, Urbino (Italy) (*scheduled*)
+
 **2026**
 
 - **Brown Bag Seminar**, University of Verona (Italy)
